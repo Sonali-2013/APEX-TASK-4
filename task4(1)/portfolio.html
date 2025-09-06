@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MYNTRA</div>
+    <nav class="menu">
+      <a href="index.html">SHOP</a>
+      <a href="quiz.html">QUIZ</a>
+      <a href="todo.html">TO-DO</a>
+      <a href="portfolio.html">PORTFOLIO</a>
+    </nav>
+  </header>
+
+  <main class="portfolio-container">
+    <section>
+      <h2>About Me</h2>
+      <p>Hi, I am a Web Development Intern at ApexPlanet Software Pvt Ltd. I love building projects with HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li>Myntra Clone Shopping Page</li>
+        <li>Responsive Quiz</li>
+        <li>To-Do List with LocalStorage</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+
+  <script src="js/form.js"></script>
+</body>
+</html>

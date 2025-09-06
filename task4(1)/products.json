@@ -1,0 +1,50 @@
+{
+  "women": [
+    { "name": "Floral Dress", "price": "₹1200", "img": "https://images.unsplash.com/photo-1520962912870-39a9f1a1c87e" },
+    { "name": "Denim Jacket", "price": "₹1800", "img": "https://images.unsplash.com/photo-1520975918310-24e23e3f6a3d" },
+    { "name": "Red Saree", "price": "₹2500", "img": "https://images.unsplash.com/photo-1593032465171-5c615b7548fc" },
+    { "name": "Blue Kurti", "price": "₹1300", "img": "https://images.unsplash.com/photo-1616442148550-d2c6c3f7c1a8" },
+    { "name": "White Top", "price": "₹999", "img": "https://images.unsplash.com/photo-1551232864-3f92b38bc5a9" },
+    { "name": "Pink Gown", "price": "₹2800", "img": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246" },
+    { "name": "Lehenga Choli", "price": "₹3500", "img": "https://images.unsplash.com/photo-1602810318383-bf3de42d7c27" },
+    { "name": "Green Skirt", "price": "₹1150", "img": "https://images.unsplash.com/photo-1589310243389-ff15f1aa60bc" },
+    { "name": "Casual Jeans", "price": "₹1700", "img": "https://images.unsplash.com/photo-1583001931059-b3dcbaba3c0f" },
+    { "name": "Ethnic Suit", "price": "₹2200", "img": "https://images.unsplash.com/photo-1603252109360-cd5227273d93" }
+  ],
+  "kids": [
+    { "name": "Boys T-shirt", "price": "₹600", "img": "https://images.unsplash.com/photo-1605733160314-4db7a8c7f5b2" },
+    { "name": "Girls Skirt", "price": "₹750", "img": "https://images.unsplash.com/photo-1593032457868-5c6b3f9e2f77" },
+    { "name": "Boys Shorts", "price": "₹500", "img": "https://images.unsplash.com/photo-1618354691373-90e2998878e7" },
+    { "name": "Kids Jacket", "price": "₹900", "img": "https://images.unsplash.com/photo-1551232864-3f92b38bc5a9" },
+    { "name": "Girls Frock", "price": "₹1200", "img": "https://images.unsplash.com/photo-1560851920-5e7b1e7e8d73" },
+    { "name": "Boys Jeans", "price": "₹850", "img": "https://images.unsplash.com/photo-1611078734558-4a73a4e7ab9c" },
+    { "name": "Girls Leggings", "price": "₹600", "img": "https://images.unsplash.com/photo-1602810318383-bf3de42d7c27" },
+    { "name": "Kids Hoodie", "price": "₹1300", "img": "https://images.unsplash.com/photo-1606813902919-1f3cbb8c3e52" },
+    { "name": "Boys Kurta", "price": "₹1100", "img": "https://images.unsplash.com/photo-1593032448916-3cb1c8eab73c" },
+    { "name": "Girls Party Dress", "price": "₹1800", "img": "https://images.unsplash.com/photo-1576566588028-86fbdc6e1f3d" }
+  ],
+  "accessories": [
+    { "name": "Sunglasses", "price": "₹700", "img": "https://images.unsplash.com/photo-1518544888050-8f6c5a1f1e1e" },
+    { "name": "Leather Belt", "price": "₹950", "img": "https://images.unsplash.com/photo-1602810318383-bf3de42d7c27" },
+    { "name": "Handbag", "price": "₹2200", "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff" },
+    { "name": "Wrist Watch", "price": "₹1800", "img": "https://images.unsplash.com/photo-1523275335684-37898b6baf30" },
+    { "name": "Scarf", "price": "₹500", "img": "https://images.unsplash.com/photo-1620799140408-4a18d1c27df3" },
+    { "name": "Cap", "price": "₹400", "img": "https://images.unsplash.com/photo-1584799582071-b64d3efee58f" },
+    { "name": "Earrings", "price": "₹650", "img": "https://images.unsplash.com/photo-1611078734558-4a73a4e7ab9c" },
+    { "name": "Necklace", "price": "₹1200", "img": "https://images.unsplash.com/photo-1600185365524-fb52a2c4a3c9" },
+    { "name": "Wallet", "price": "₹999", "img": "https://images.unsplash.com/photo-1587049352846-4b0b8fb50a62" },
+    { "name": "Ring", "price": "₹1500", "img": "https://images.unsplash.com/photo-1620799140408-4a18d1c27df3" }
+  ],
+  "shoes": [
+    { "name": "Sneakers", "price": "₹2200", "img": "https://images.unsplash.com/photo-1528701800489-20be9c6a9e19" },
+    { "name": "Heels", "price": "₹1999", "img": "https://images.unsplash.com/photo-1606813902919-1f3cbb8c3e52" },
+    { "name": "Sports Shoes", "price": "₹2400", "img": "https://images.unsplash.com/photo-1606813902909-352269b40107" },
+    { "name": "Loafers", "price": "₹1700", "img": "https://images.unsplash.com/photo-1588345921523-2f6f93f1a3a7" },
+    { "name": "Sandals", "price": "₹1300", "img": "https://images.unsplash.com/photo-1612444530582-7a67f03b7df4" },
+    { "name": "Formal Shoes", "price": "₹2800", "img": "https://images.unsplash.com/photo-1618354691373-90e2998878e7" },
+    { "name": "Flip Flops", "price": "₹500", "img": "https://images.unsplash.com/photo-1618354690801-819e93915c93" },
+    { "name": "Boots", "price": "₹3200", "img": "https://images.unsplash.com/photo-1600185365524-fb52a2c4a3c9" },
+    { "name": "Running Shoes", "price": "₹2600", "img": "https://images.unsplash.com/photo-1618354690801-819e93915c93" },
+    { "name": "Slip Ons", "price": "₹1100", "img": "https://images.unsplash.com/photo-1593032465171-5c615b7548fc" }
+  ]
+}

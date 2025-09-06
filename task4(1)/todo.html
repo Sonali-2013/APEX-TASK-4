@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MYNTRA</div>
+    <nav class="menu">
+      <a href="index.html">SHOP</a>
+      <a href="quiz.html">QUIZ</a>
+      <a href="todo.html">TO-DO</a>
+      <a href="portfolio.html">PORTFOLIO</a>
+    </nav>
+  </header>
+
+  <main class="todo-container">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </main>
+
+  <script src="js/todo.js"></script>
+</body>
+</html>

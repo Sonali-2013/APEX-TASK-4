@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myntra Clone</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">MYNTRA</div>
+    <nav class="menu">
+      <a href="index.html" onclick="showCategory('women')">WOMEN</a>
+      <a href="#" onclick="showCategory('kids')">KIDS</a>
+      <a href="#" onclick="showCategory('accessories')">ACCESSORIES</a>
+      <a href="#" onclick="showCategory('shoes')">SHOES</a>
+      <a href="quiz.html">QUIZ</a>
+      <a href="todo.html">TO-DO</a>
+      <a href="portfolio.html">PORTFOLIO</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search for products, brands and more">
+    </div>
+    <div class="icons">
+      <span>👤 Profile</span>
+      <span>🛒 <span id="cartCount">0</span></span>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>FILTERS</h3>
+      <label>Price:</label>
+      <select id="priceFilter" onchange="applyFilters()">
+        <option value="all">All</option>
+        <option value="low">Below ₹1000</option>
+        <option value="mid">₹1000 - ₹2000</option>
+        <option value="high">Above ₹2000</option>
+      </select>
+    </aside>
+
+    <!-- Product Grid -->
+    <main class="products">
+      <div id="product-list" class="grid"></div>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
